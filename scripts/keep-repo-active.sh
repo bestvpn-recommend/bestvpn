@@ -4,7 +4,7 @@ set -euo pipefail
 
 repo_dir="$(cd "$(dirname "$0")/.." && pwd)"
 readme_path="$repo_dir/README.md"
-timestamp="$(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M Asia/Shanghai')"
+timestamp="$(TZ=Asia/Shanghai date '+%Y-%m-%d')"
 
 if ! command -v git >/dev/null 2>&1; then
   echo "git is required"
@@ -25,7 +25,7 @@ cd "$repo_dir"
 
 git pull --ff-only origin main
 
-perl -0pi -e 's/<!-- auto-activity:start -->\n.*?\n<!-- auto-activity:end -->/"<!-- auto-activity:start -->\n自动更新时间：'"$timestamp"'\n<!-- auto-activity:end -->"/se' "$readme_path"
+perl -0pi -e 's/<!-- auto-activity:start -->\n.*?\n<!-- auto-activity:end -->/"<!-- auto-activity:start -->\n更新时间：'"$timestamp"'\n<!-- auto-activity:end -->"/se' "$readme_path"
 
 git add README.md
 
