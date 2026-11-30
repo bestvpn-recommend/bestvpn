@@ -6,7 +6,7 @@
 
 | 档位 | 机场 | 代表套餐实付 | 对应流量 |
 | --- | --- | ---: | --- |
-| 小众高性价比 | [**小众机场**](https://xn--3oq31r84d11n.com/plans) | **¥9.90/月** | 100 GB/月，含三网优化节点 |
+| 小众高性价比 | [**小众机场**](https://xn--3oq31r84d11n.com/?ref=6P7U5KTQEQPD) | **¥9.90/月** | 100 GB/月，含三网优化节点 |
 | 小众高性价比 | [**绿叶机场 LinkCube**](https://linkcube.org/) | **¥15/月** | 100 GB/月，BGP 中转 |
 | 大众专线 | [花云 FlowerCloud](https://flowercloud.net/) | ¥39/月 | Lite，150 GiB/月 |
 | 大众专线 | [奶昔 Nexitally](https://nxboom.com/Price.aspx) | ¥123.33/31 天 | Smart Access，500 GB/31 天 |
@@ -27,7 +27,7 @@
 
 **¥9.90 的轻量档就能用电信、联通、移动三网优化节点。** 在此次测试的网络上，晚高峰连接表现稳定。如果你主要在晚上用，值得先花一个月的费用，在自己的宽带上试试。
 
-支持 **VLESS、Hysteria 2（HY2）**，提供 **IPv4 / IPv6 双栈节点**。Android 可用 Clash Meta，iPhone 可用小火箭。偶尔流量不够时，已有有效套餐的用户可花 ¥14.90 加购 100 GB 当期流量。[查看在售套餐](https://xn--3oq31r84d11n.com/plans)
+支持 **VLESS、Hysteria 2（HY2）**，提供 **IPv4 / IPv6 双栈节点**。Android 可用 Clash Meta，iPhone 可用小火箭。偶尔流量不够时，已有有效套餐的用户可花 ¥14.90 加购 100 GB 当期流量。[查看在售套餐](https://xn--3oq31r84d11n.com/?ref=6P7U5KTQEQPD)
 
 ### 绿叶机场 LinkCube｜BGP 中转与本土 ISP 落地
 
